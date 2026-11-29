@@ -7020,7 +7020,9 @@
  },
  "APT:2026000585": {
   "first_seen": "2026-11-20",
-  "reminded": [],
+  "reminded": [
+   "tomorrow"
+  ],
   "name": "고양 한신더휴 퍼스트원",
   "region": "경기",
   "type": "APT 일반분양",
@@ -7033,7 +7035,9 @@
  },
  "APT:2026000575": {
   "first_seen": "2026-11-20",
-  "reminded": [],
+  "reminded": [
+   "tomorrow"
+  ],
   "name": "왕숙 한신더휴 센텀(남양주 왕숙 A-17BL) 공공분양주택",
   "region": "경기",
   "type": "APT 일반분양",
@@ -7099,7 +7103,9 @@
  },
  "APT:2026000591": {
   "first_seen": "2026-11-21",
-  "reminded": [],
+  "reminded": [
+   "tomorrow"
+  ],
   "name": "소사 휴먼빌",
   "region": "경기",
   "type": "APT 일반분양",
@@ -7143,7 +7149,9 @@
  },
  "REMND:2026930048": {
   "first_seen": "2026-11-24",
-  "reminded": [],
+  "reminded": [
+   "tomorrow"
+  ],
   "name": "동탄신도시 금강펜테리움 7차 센트럴파크 불법행위재공급",
   "region": "경기",
   "type": "무순위/잔여세대",
@@ -7156,7 +7164,9 @@
  },
  "REMND:2026910305": {
   "first_seen": "2026-11-24",
-  "reminded": [],
+  "reminded": [
+   "tomorrow"
+  ],
   "name": "판교TH212(2차)",
   "region": "경기",
   "type": "무순위/잔여세대",
@@ -7169,7 +7179,9 @@
  },
  "REMND:2026910304": {
   "first_seen": "2026-11-24",
-  "reminded": [],
+  "reminded": [
+   "tomorrow"
+  ],
   "name": "더샵 분당하이스트(2차)",
   "region": "경기",
   "type": "무순위/잔여세대",
@@ -7182,7 +7194,9 @@
  },
  "REMND:2026910303": {
   "first_seen": "2026-11-24",
-  "reminded": [],
+  "reminded": [
+   "tomorrow"
+  ],
   "name": "동탄신도시 금강펜테리움 7차 센트럴파크(2차)",
   "region": "경기",
   "type": "무순위/잔여세대",
