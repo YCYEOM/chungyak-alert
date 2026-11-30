@@ -6167,7 +6167,8 @@
   "first_seen": "2026-10-31",
   "reminded": [
    "tomorrow",
-   "today"
+   "today",
+   "announce"
   ],
   "name": "안산신길2지구 B-1블록 공공분양주택(본청약)",
   "region": "경기",
@@ -6952,7 +6953,8 @@
   "reminded": [
    "tomorrow",
    "today",
-   "cmpet"
+   "cmpet",
+   "announce"
   ],
   "name": "검암역 푸르지오 프라베뉴 (B-1BL) 공공분양주택",
   "region": "인천",
@@ -7002,7 +7004,9 @@
  },
  "LH:2015122300021098": {
   "first_seen": "2026-11-19",
-  "reminded": [],
+  "reminded": [
+   "lh_end"
+  ],
   "name": "서울삼전,강동천호,LH수서1,LH수서2 행복주택 예비입주자 모집공고",
   "region": "서울특별시",
   "type": "LH 임대",
@@ -7021,7 +7025,8 @@
  "APT:2026000585": {
   "first_seen": "2026-11-20",
   "reminded": [
-   "tomorrow"
+   "tomorrow",
+   "today"
   ],
   "name": "고양 한신더휴 퍼스트원",
   "region": "경기",
@@ -7036,7 +7041,8 @@
  "APT:2026000575": {
   "first_seen": "2026-11-20",
   "reminded": [
-   "tomorrow"
+   "tomorrow",
+   "today"
   ],
   "name": "왕숙 한신더휴 센텀(남양주 왕숙 A-17BL) 공공분양주택",
   "region": "경기",
@@ -7104,7 +7110,8 @@
  "APT:2026000591": {
   "first_seen": "2026-11-21",
   "reminded": [
-   "tomorrow"
+   "tomorrow",
+   "today"
   ],
   "name": "소사 휴먼빌",
   "region": "경기",
@@ -7140,7 +7147,9 @@
  },
  "LH:2015122300021131": {
   "first_seen": "2026-11-23",
-  "reminded": [],
+  "reminded": [
+   "lh_end"
+  ],
   "name": "[정정공고]서울삼전,강동천호,LH수서1,LH수서2 행복주택 예비입주자 모집공고",
   "region": "서울특별시",
   "type": "LH 임대",
@@ -7150,7 +7159,8 @@
  "REMND:2026930048": {
   "first_seen": "2026-11-24",
   "reminded": [
-   "tomorrow"
+   "tomorrow",
+   "today"
   ],
   "name": "동탄신도시 금강펜테리움 7차 센트럴파크 불법행위재공급",
   "region": "경기",
@@ -7165,7 +7175,8 @@
  "REMND:2026910305": {
   "first_seen": "2026-11-24",
   "reminded": [
-   "tomorrow"
+   "tomorrow",
+   "today"
   ],
   "name": "판교TH212(2차)",
   "region": "경기",
@@ -7180,7 +7191,8 @@
  "REMND:2026910304": {
   "first_seen": "2026-11-24",
   "reminded": [
-   "tomorrow"
+   "tomorrow",
+   "today"
   ],
   "name": "더샵 분당하이스트(2차)",
   "region": "경기",
@@ -7195,7 +7207,8 @@
  "REMND:2026910303": {
   "first_seen": "2026-11-24",
   "reminded": [
-   "tomorrow"
+   "tomorrow",
+   "today"
   ],
   "name": "동탄신도시 금강펜테리움 7차 센트럴파크(2차)",
   "region": "경기",
@@ -7209,7 +7222,9 @@
  },
  "REMND:2026910302": {
   "first_seen": "2026-11-24",
-  "reminded": [],
+  "reminded": [
+   "tomorrow"
+  ],
   "name": "한화포레나 영흥숲(4차)",
   "region": "경기",
   "type": "무순위/잔여세대",
@@ -7222,7 +7237,9 @@
  },
  "REMND:2026910301": {
   "first_seen": "2026-11-24",
-  "reminded": [],
+  "reminded": [
+   "tomorrow"
+  ],
   "name": "이천 서희스타힐스 SKY (조합원 취소분)",
   "region": "경기",
   "type": "무순위/잔여세대",
@@ -7306,7 +7323,9 @@
  },
  "REMND:2026910311": {
   "first_seen": "2026-11-27",
-  "reminded": [],
+  "reminded": [
+   "tomorrow"
+  ],
   "name": "향남역 그로브 스위첸",
   "region": "경기",
   "type": "무순위/잔여세대",
@@ -7319,7 +7338,9 @@
  },
  "OFCTL:2026950099": {
   "first_seen": "2026-11-27",
-  "reminded": [],
+  "reminded": [
+   "tomorrow"
+  ],
   "name": "더샵 퍼스트월드",
   "region": "서울",
   "type": "오피스텔/도시형",
