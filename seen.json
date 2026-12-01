@@ -6757,7 +6757,8 @@
   "reminded": [
    "tomorrow",
    "today",
-   "cmpet"
+   "cmpet",
+   "announce"
   ],
   "name": "아르뮤제자이",
   "region": "경기",
@@ -6774,7 +6775,8 @@
   "reminded": [
    "tomorrow",
    "today",
-   "cmpet"
+   "cmpet",
+   "announce"
   ],
   "name": "부천대장 하우스토리 디센트(부천대장지구 A2BL) 공공분양주택",
   "region": "경기",
@@ -6824,7 +6826,8 @@
   "first_seen": "2026-11-14",
   "reminded": [
    "tomorrow",
-   "today"
+   "today",
+   "cmpet"
   ],
   "name": "경희궁 에피트",
   "region": "서울",
@@ -6924,7 +6927,9 @@
  },
  "LH:2015122300021108": {
   "first_seen": "2026-11-18",
-  "reminded": [],
+  "reminded": [
+   "lh_end"
+  ],
   "name": "수원당수 1, 2단지 행복주택 입주자격완화 동호지정 입주자 모집[선계약/후검증]('26.11.18.)",
   "region": "경기도",
   "type": "LH 임대",
@@ -6968,7 +6973,9 @@
  },
  "LH:2015122300021121": {
   "first_seen": "2026-11-19",
-  "reminded": [],
+  "reminded": [
+   "lh_end"
+  ],
   "name": "인천논현 LH16단지 (인천논현4 1블록) 창업지원주택 입주자 모집[인정업종 확대, 선착순동호지정, 선계약후검증](입주자모집공고일 : 2026.11.19.)",
   "region": "인천광역시",
   "type": "LH 임대",
@@ -6977,7 +6984,9 @@
  },
  "LH:2015122300021119": {
   "first_seen": "2026-11-19",
-  "reminded": [],
+  "reminded": [
+   "lh_end"
+  ],
   "name": "[정정공고]수원당수 1, 2단지 행복주택 입주자격완화 동호지정 입주자 모집[선계약/후검증]('26.11.18.)",
   "region": "경기도",
   "type": "LH 임대",
@@ -7095,7 +7104,8 @@
   "reminded": [
    "tomorrow",
    "today",
-   "cmpet"
+   "cmpet",
+   "announce"
   ],
   "name": "아르뮤제자이",
   "region": "경기",
@@ -7176,7 +7186,8 @@
   "first_seen": "2026-11-24",
   "reminded": [
    "tomorrow",
-   "today"
+   "today",
+   "cmpet"
   ],
   "name": "판교TH212(2차)",
   "region": "경기",
@@ -7192,7 +7203,8 @@
   "first_seen": "2026-11-24",
   "reminded": [
    "tomorrow",
-   "today"
+   "today",
+   "cmpet"
   ],
   "name": "더샵 분당하이스트(2차)",
   "region": "경기",
@@ -7208,7 +7220,8 @@
   "first_seen": "2026-11-24",
   "reminded": [
    "tomorrow",
-   "today"
+   "today",
+   "cmpet"
   ],
   "name": "동탄신도시 금강펜테리움 7차 센트럴파크(2차)",
   "region": "경기",
@@ -7223,7 +7236,8 @@
  "REMND:2026910302": {
   "first_seen": "2026-11-24",
   "reminded": [
-   "tomorrow"
+   "tomorrow",
+   "today"
   ],
   "name": "한화포레나 영흥숲(4차)",
   "region": "경기",
@@ -7238,7 +7252,8 @@
  "REMND:2026910301": {
   "first_seen": "2026-11-24",
   "reminded": [
-   "tomorrow"
+   "tomorrow",
+   "today"
   ],
   "name": "이천 서희스타힐스 SKY (조합원 취소분)",
   "region": "경기",
@@ -7279,7 +7294,9 @@
  },
  "LH:2015122300021149": {
   "first_seen": "2026-11-26",
-  "reminded": [],
+  "reminded": [
+   "lh_end"
+  ],
   "name": "[정정공고]수원당수 1, 2단지 행복주택 입주자격완화 동호지정 입주자 모집[선계약/후검증]('26.11.18.)",
   "region": "경기도",
   "type": "LH 임대",
@@ -7310,7 +7327,9 @@
  },
  "REMND:2026930047": {
   "first_seen": "2026-11-27",
-  "reminded": [],
+  "reminded": [
+   "tomorrow"
+  ],
   "name": "청량리 롯데캐슬 하이루체",
   "region": "서울",
   "type": "무순위/잔여세대",
@@ -7324,7 +7343,8 @@
  "REMND:2026910311": {
   "first_seen": "2026-11-27",
   "reminded": [
-   "tomorrow"
+   "tomorrow",
+   "today"
   ],
   "name": "향남역 그로브 스위첸",
   "region": "경기",
@@ -7339,7 +7359,8 @@
  "OFCTL:2026950099": {
   "first_seen": "2026-11-27",
   "reminded": [
-   "tomorrow"
+   "tomorrow",
+   "today"
   ],
   "name": "더샵 퍼스트월드",
   "region": "서울",
