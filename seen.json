@@ -6793,7 +6793,8 @@
   "reminded": [
    "tomorrow",
    "today",
-   "cmpet"
+   "cmpet",
+   "announce"
   ],
   "name": "중화역 라온프라이빗 센트로",
   "region": "서울",
@@ -6810,7 +6811,8 @@
   "reminded": [
    "tomorrow",
    "today",
-   "cmpet"
+   "cmpet",
+   "announce"
   ],
   "name": "해링턴 플레이스 문래",
   "region": "서울",
@@ -6901,7 +6903,9 @@
  },
  "LH:0000061209": {
   "first_seen": "2026-11-17",
-  "reminded": [],
+  "reminded": [
+   "lh_end"
+  ],
   "name": "NHF제13호 화성봉담2 그랑드비체5단지 가정어린이집 운영예정자 모집 공고",
   "region": "경기도",
   "type": "LH 임대",
@@ -6995,7 +6999,9 @@
  },
  "LH:2015122300021117": {
   "first_seen": "2026-11-19",
-  "reminded": [],
+  "reminded": [
+   "lh_end"
+  ],
   "name": "학익 SK VIEW(학익 1구역 주택재개발정비사업) 국민임대주택 입주자 모집 공고(당해 사업지구 철거민)",
   "region": "인천광역시",
   "type": "LH 임대",
@@ -7004,7 +7010,9 @@
  },
  "LH:2015122300021099": {
   "first_seen": "2026-11-19",
-  "reminded": [],
+  "reminded": [
+   "lh_end"
+  ],
   "name": "'26년 11월 인천시(남동구) 행복주택 입주자격완화 예비입주자 모집",
   "region": "인천광역시",
   "type": "LH 임대",
@@ -7237,7 +7245,8 @@
   "first_seen": "2026-11-24",
   "reminded": [
    "tomorrow",
-   "today"
+   "today",
+   "cmpet"
   ],
   "name": "한화포레나 영흥숲(4차)",
   "region": "경기",
@@ -7253,7 +7262,8 @@
   "first_seen": "2026-11-24",
   "reminded": [
    "tomorrow",
-   "today"
+   "today",
+   "cmpet"
   ],
   "name": "이천 서희스타힐스 SKY (조합원 취소분)",
   "region": "경기",
@@ -7328,7 +7338,8 @@
  "REMND:2026930047": {
   "first_seen": "2026-11-27",
   "reminded": [
-   "tomorrow"
+   "tomorrow",
+   "today"
   ],
   "name": "청량리 롯데캐슬 하이루체",
   "region": "서울",
@@ -7344,7 +7355,8 @@
   "first_seen": "2026-11-27",
   "reminded": [
    "tomorrow",
-   "today"
+   "today",
+   "cmpet"
   ],
   "name": "향남역 그로브 스위첸",
   "region": "경기",
@@ -7360,7 +7372,8 @@
   "first_seen": "2026-11-27",
   "reminded": [
    "tomorrow",
-   "today"
+   "today",
+   "cmpet"
   ],
   "name": "더샵 퍼스트월드",
   "region": "서울",
