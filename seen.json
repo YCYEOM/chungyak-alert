@@ -7032,7 +7032,9 @@
  },
  "LH:2015122300021109": {
   "first_seen": "2026-11-19",
-  "reminded": [],
+  "reminded": [
+   "lh_end"
+  ],
   "name": "2026년 서울특별시 영구임대주택 예비입주자 모집",
   "region": "서울특별시",
   "type": "LH 임대",
@@ -7043,7 +7045,8 @@
   "first_seen": "2026-11-20",
   "reminded": [
    "tomorrow",
-   "today"
+   "today",
+   "cmpet"
   ],
   "name": "고양 한신더휴 퍼스트원",
   "region": "경기",
@@ -7059,7 +7062,8 @@
   "first_seen": "2026-11-20",
   "reminded": [
    "tomorrow",
-   "today"
+   "today",
+   "cmpet"
   ],
   "name": "왕숙 한신더휴 센텀(남양주 왕숙 A-17BL) 공공분양주택",
   "region": "경기",
@@ -7129,7 +7133,8 @@
   "first_seen": "2026-11-21",
   "reminded": [
    "tomorrow",
-   "today"
+   "today",
+   "cmpet"
   ],
   "name": "소사 휴먼빌",
   "region": "경기",
@@ -7156,7 +7161,9 @@
  },
  "LH:2015122300021130": {
   "first_seen": "2026-11-23",
-  "reminded": [],
+  "reminded": [
+   "lh_end"
+  ],
   "name": "수원시지역 호매실21단지, 고등2단지 행복주택 입주자격완화[선계약 후검증] 입주자 모집(2026.11.23)",
   "region": "경기도",
   "type": "LH 임대",
@@ -7178,7 +7185,8 @@
   "first_seen": "2026-11-24",
   "reminded": [
    "tomorrow",
-   "today"
+   "today",
+   "announce"
   ],
   "name": "동탄신도시 금강펜테리움 7차 센트럴파크 불법행위재공급",
   "region": "경기",
@@ -7195,7 +7203,8 @@
   "reminded": [
    "tomorrow",
    "today",
-   "cmpet"
+   "cmpet",
+   "announce"
   ],
   "name": "판교TH212(2차)",
   "region": "경기",
@@ -7212,7 +7221,8 @@
   "reminded": [
    "tomorrow",
    "today",
-   "cmpet"
+   "cmpet",
+   "announce"
   ],
   "name": "더샵 분당하이스트(2차)",
   "region": "경기",
@@ -7229,7 +7239,8 @@
   "reminded": [
    "tomorrow",
    "today",
-   "cmpet"
+   "cmpet",
+   "announce"
   ],
   "name": "동탄신도시 금강펜테리움 7차 센트럴파크(2차)",
   "region": "경기",
@@ -7277,7 +7288,9 @@
  },
  "LH:2015122300021124": {
   "first_seen": "2026-11-24",
-  "reminded": [],
+  "reminded": [
+   "lh_end"
+  ],
   "name": "[선계약후검증]이천갈산3 국민임대주택 추가 모집",
   "region": "경기도",
   "type": "LH 임대",
@@ -7315,7 +7328,9 @@
  },
  "LH:2015122300021146": {
   "first_seen": "2026-11-26",
-  "reminded": [],
+  "reminded": [
+   "lh_end"
+  ],
   "name": "[정정공고]수원시지역 호매실21단지, 고등2단지 행복주택 입주자격완화[선계약 후검증] 입주자 모집(2026.11.23)",
   "region": "경기도",
   "type": "LH 임대",
@@ -7419,5 +7434,70 @@
   "type": "LH 임대",
   "rcept_endde": "2026-12-15",
   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021145&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=10&mi=1026"
+ },
+ "APT:2026000618": {
+  "first_seen": "2026-12-03",
+  "reminded": [],
+  "name": "의왕역 한신더휴(조합원 취소분)",
+  "region": "경기",
+  "type": "APT 일반분양",
+  "rcept_bgnde": "2026-12-14",
+  "rcept_endde": "2026-12-17",
+  "spsply_bgnde": "2026-12-14",
+  "spsply_endde": "2026-12-14",
+  "przwner_de": "2026-12-23",
+  "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000618&pblancNo=2026000618"
+ },
+ "REMND:2026930049": {
+  "first_seen": "2026-12-03",
+  "reminded": [],
+  "name": "e편한세상 시흥장현 퍼스트베뉴",
+  "region": "경기",
+  "type": "무순위/잔여세대",
+  "rcept_bgnde": "2026-12-07",
+  "rcept_endde": "2026-12-07",
+  "spsply_bgnde": "2026-12-07",
+  "spsply_endde": "2026-12-07",
+  "przwner_de": "2026-12-10",
+  "url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026930049&pblancNo=2026930049"
+ },
+ "REMND:2026910313": {
+  "first_seen": "2026-12-03",
+  "reminded": [],
+  "name": "아크메르 동탄 99",
+  "region": "경기",
+  "type": "무순위/잔여세대",
+  "rcept_bgnde": "2026-12-07",
+  "rcept_endde": "2026-12-07",
+  "spsply_bgnde": null,
+  "spsply_endde": null,
+  "przwner_de": "2026-12-10",
+  "url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910313&pblancNo=2026910313"
+ },
+ "REMND:2026910312": {
+  "first_seen": "2026-12-03",
+  "reminded": [],
+  "name": "아크메르 동탄 95",
+  "region": "경기",
+  "type": "무순위/잔여세대",
+  "rcept_bgnde": "2026-12-07",
+  "rcept_endde": "2026-12-07",
+  "spsply_bgnde": null,
+  "spsply_endde": null,
+  "przwner_de": "2026-12-10",
+  "url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910312&pblancNo=2026910312"
+ },
+ "REMND:2026910308": {
+  "first_seen": "2026-12-03",
+  "reminded": [],
+  "name": "화성 향남 롯데캐슬 시그니처",
+  "region": "경기",
+  "type": "무순위/잔여세대",
+  "rcept_bgnde": "2026-12-08",
+  "rcept_endde": "2026-12-08",
+  "spsply_bgnde": null,
+  "spsply_endde": null,
+  "przwner_de": "2026-12-11",
+  "url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910308&pblancNo=2026910308"
  }
 }
