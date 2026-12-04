@@ -6151,7 +6151,8 @@
   "first_seen": "2026-10-31",
   "reminded": [
    "tomorrow",
-   "today"
+   "today",
+   "announce"
   ],
   "name": "안산신길2 A-6블록 신혼희망타운(공공분양)(본청약)",
   "region": "경기",
@@ -6829,7 +6830,8 @@
   "reminded": [
    "tomorrow",
    "today",
-   "cmpet"
+   "cmpet",
+   "announce"
   ],
   "name": "경희궁 에피트",
   "region": "서울",
@@ -7257,7 +7259,8 @@
   "reminded": [
    "tomorrow",
    "today",
-   "cmpet"
+   "cmpet",
+   "announce"
   ],
   "name": "한화포레나 영흥숲(4차)",
   "region": "경기",
@@ -7274,7 +7277,8 @@
   "reminded": [
    "tomorrow",
    "today",
-   "cmpet"
+   "cmpet",
+   "announce"
   ],
   "name": "이천 서희스타힐스 SKY (조합원 취소분)",
   "region": "경기",
@@ -7371,7 +7375,8 @@
   "reminded": [
    "tomorrow",
    "today",
-   "cmpet"
+   "cmpet",
+   "announce"
   ],
   "name": "향남역 그로브 스위첸",
   "region": "경기",
@@ -7388,7 +7393,8 @@
   "reminded": [
    "tomorrow",
    "today",
-   "cmpet"
+   "cmpet",
+   "announce"
   ],
   "name": "더샵 퍼스트월드",
   "region": "서울",
@@ -7499,5 +7505,44 @@
   "spsply_endde": null,
   "przwner_de": "2026-12-11",
   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910308&pblancNo=2026910308"
+ },
+ "APT:2026000619": {
+  "first_seen": "2026-12-04",
+  "reminded": [],
+  "name": "용인 양지 서희스타힐스 하이뷰(조합원취소분)(2회차)",
+  "region": "경기",
+  "type": "APT 일반분양",
+  "rcept_bgnde": "2026-12-14",
+  "rcept_endde": "2026-12-15",
+  "spsply_bgnde": null,
+  "spsply_endde": null,
+  "przwner_de": "2026-12-21",
+  "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000619&pblancNo=2026000619"
+ },
+ "APT:2026000547": {
+  "first_seen": "2026-12-04",
+  "reminded": [],
+  "name": "서초 롯데캐슬 아트팰리스",
+  "region": "서울",
+  "type": "APT 일반분양",
+  "rcept_bgnde": "2026-12-14",
+  "rcept_endde": "2026-12-17",
+  "spsply_bgnde": "2026-12-14",
+  "spsply_endde": "2026-12-14",
+  "przwner_de": "2026-12-23",
+  "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000547&pblancNo=2026000547"
+ },
+ "OFCTL:2026950101": {
+  "first_seen": "2026-12-04",
+  "reminded": [],
+  "name": "에르노 플레이스 위례",
+  "region": "경기",
+  "type": "오피스텔/도시형",
+  "rcept_bgnde": "2026-12-09",
+  "rcept_endde": "2026-12-10",
+  "spsply_bgnde": null,
+  "spsply_endde": null,
+  "przwner_de": "2026-12-15",
+  "url": "https://www.applyhome.co.kr/ai/aia/selectPRMOLttotPblancDetailView.do?houseManageNo=2026950101&pblancNo=2026950101&houseSecd=02"
  }
 }
