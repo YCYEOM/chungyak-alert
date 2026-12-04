@@ -7544,5 +7544,14 @@
   "spsply_endde": null,
   "przwner_de": "2026-12-15",
   "url": "https://www.applyhome.co.kr/ai/aia/selectPRMOLttotPblancDetailView.do?houseManageNo=2026950101&pblancNo=2026950101&houseSecd=02"
+ },
+ "LH:2015122300021161": {
+  "first_seen": "2026-12-04",
+  "reminded": [],
+  "name": "하남풍산3단지 국민임대 예비입주자 모집",
+  "region": "경기도",
+  "type": "LH 임대",
+  "rcept_endde": "2026-12-16",
+  "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021161&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026"
  }
 }
