@@ -7150,7 +7150,9 @@
  },
  "OFCTL:2026950089": {
   "first_seen": "2026-11-21",
-  "reminded": [],
+  "reminded": [
+   "tomorrow"
+  ],
   "name": "청라 아크원 푸르지오",
   "region": "인천",
   "type": "오피스텔/도시형",
@@ -7343,7 +7345,9 @@
  },
  "APT:2026000611": {
   "first_seen": "2026-11-27",
-  "reminded": [],
+  "reminded": [
+   "tomorrow"
+  ],
   "name": "병점복합타운 주복1블록 공공분양",
   "region": "경기",
   "type": "APT 일반분양",
@@ -7408,7 +7412,9 @@
  },
  "APT:2026000612": {
   "first_seen": "2026-11-28",
-  "reminded": [],
+  "reminded": [
+   "tomorrow"
+  ],
   "name": "용인반도체클러스터 동일하이빌 파크밸리 2단지(D1-2블록)",
   "region": "경기",
   "type": "APT 일반분양",
@@ -7421,7 +7427,9 @@
  },
  "APT:2026000574": {
   "first_seen": "2026-11-28",
-  "reminded": [],
+  "reminded": [
+   "tomorrow"
+  ],
   "name": "송도 대광로제비앙 모아엘가",
   "region": "인천",
   "type": "APT 일반분양",
@@ -7456,7 +7464,9 @@
  },
  "REMND:2026930049": {
   "first_seen": "2026-12-03",
-  "reminded": [],
+  "reminded": [
+   "tomorrow"
+  ],
   "name": "e편한세상 시흥장현 퍼스트베뉴",
   "region": "경기",
   "type": "무순위/잔여세대",
@@ -7469,7 +7479,9 @@
  },
  "REMND:2026910313": {
   "first_seen": "2026-12-03",
-  "reminded": [],
+  "reminded": [
+   "tomorrow"
+  ],
   "name": "아크메르 동탄 99",
   "region": "경기",
   "type": "무순위/잔여세대",
@@ -7482,7 +7494,9 @@
  },
  "REMND:2026910312": {
   "first_seen": "2026-12-03",
-  "reminded": [],
+  "reminded": [
+   "tomorrow"
+  ],
   "name": "아크메르 동탄 95",
   "region": "경기",
   "type": "무순위/잔여세대",
