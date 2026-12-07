@@ -6885,7 +6885,9 @@
  },
  "LH:2015122300021058": {
   "first_seen": "2026-11-16",
-  "reminded": [],
+  "reminded": [
+   "lh_end"
+  ],
   "name": "위례 A2-7블록 신혼희망타운 행복주택 가정어린이집 운영예정자 모집공고",
   "region": "경기도",
   "type": "LH 임대",
@@ -7151,7 +7153,8 @@
  "OFCTL:2026950089": {
   "first_seen": "2026-11-21",
   "reminded": [
-   "tomorrow"
+   "tomorrow",
+   "today"
   ],
   "name": "청라 아크원 푸르지오",
   "region": "인천",
@@ -7346,7 +7349,8 @@
  "APT:2026000611": {
   "first_seen": "2026-11-27",
   "reminded": [
-   "tomorrow"
+   "tomorrow",
+   "today"
   ],
   "name": "병점복합타운 주복1블록 공공분양",
   "region": "경기",
@@ -7362,7 +7366,8 @@
   "first_seen": "2026-11-27",
   "reminded": [
    "tomorrow",
-   "today"
+   "today",
+   "announce"
   ],
   "name": "청량리 롯데캐슬 하이루체",
   "region": "서울",
@@ -7413,7 +7418,8 @@
  "APT:2026000612": {
   "first_seen": "2026-11-28",
   "reminded": [
-   "tomorrow"
+   "tomorrow",
+   "today"
   ],
   "name": "용인반도체클러스터 동일하이빌 파크밸리 2단지(D1-2블록)",
   "region": "경기",
@@ -7428,7 +7434,8 @@
  "APT:2026000574": {
   "first_seen": "2026-11-28",
   "reminded": [
-   "tomorrow"
+   "tomorrow",
+   "today"
   ],
   "name": "송도 대광로제비앙 모아엘가",
   "region": "인천",
@@ -7465,7 +7472,8 @@
  "REMND:2026930049": {
   "first_seen": "2026-12-03",
   "reminded": [
-   "tomorrow"
+   "tomorrow",
+   "today"
   ],
   "name": "e편한세상 시흥장현 퍼스트베뉴",
   "region": "경기",
@@ -7480,7 +7488,8 @@
  "REMND:2026910313": {
   "first_seen": "2026-12-03",
   "reminded": [
-   "tomorrow"
+   "tomorrow",
+   "today"
   ],
   "name": "아크메르 동탄 99",
   "region": "경기",
@@ -7495,7 +7504,8 @@
  "REMND:2026910312": {
   "first_seen": "2026-12-03",
   "reminded": [
-   "tomorrow"
+   "tomorrow",
+   "today"
   ],
   "name": "아크메르 동탄 95",
   "region": "경기",
@@ -7509,7 +7519,9 @@
  },
  "REMND:2026910308": {
   "first_seen": "2026-12-03",
-  "reminded": [],
+  "reminded": [
+   "tomorrow"
+  ],
   "name": "화성 향남 롯데캐슬 시그니처",
   "region": "경기",
   "type": "무순위/잔여세대",
@@ -7648,7 +7660,9 @@
  },
  "OFCTL:2026950100": {
   "first_seen": "2026-12-05",
-  "reminded": [],
+  "reminded": [
+   "tomorrow"
+  ],
   "name": "호반써밋 에디션 위례",
   "region": "경기",
   "type": "오피스텔/도시형",
