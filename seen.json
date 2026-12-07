@@ -7672,5 +7672,14 @@
   "spsply_endde": null,
   "przwner_de": "2026-12-11",
   "url": "https://www.applyhome.co.kr/ai/aia/selectPRMOLttotPblancDetailView.do?houseManageNo=2026950100&pblancNo=2026950100&houseSecd=02"
+ },
+ "LH:2015122300021172": {
+  "first_seen": "2026-12-07",
+  "reminded": [],
+  "name": "20261207_부천시 행복주택 예비입주자 모집공고",
+  "region": "경기도",
+  "type": "LH 임대",
+  "rcept_endde": "2026-12-23",
+  "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021172&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=10&mi=1026"
  }
 }
