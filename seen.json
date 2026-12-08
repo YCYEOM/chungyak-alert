@@ -6474,7 +6474,8 @@
   "first_seen": "2026-11-07",
   "reminded": [
    "tomorrow",
-   "today"
+   "today",
+   "announce"
   ],
   "name": "시흥 거모 아테라(시흥거모 A-6BL) 신혼희망타운(공공분양)(본청약)",
   "region": "경기",
@@ -7067,7 +7068,8 @@
   "reminded": [
    "tomorrow",
    "today",
-   "cmpet"
+   "cmpet",
+   "announce"
   ],
   "name": "왕숙 한신더휴 센텀(남양주 왕숙 A-17BL) 공공분양주택",
   "region": "경기",
@@ -7138,7 +7140,8 @@
   "reminded": [
    "tomorrow",
    "today",
-   "cmpet"
+   "cmpet",
+   "announce"
   ],
   "name": "소사 휴먼빌",
   "region": "경기",
@@ -7154,7 +7157,8 @@
   "first_seen": "2026-11-21",
   "reminded": [
    "tomorrow",
-   "today"
+   "today",
+   "cmpet"
   ],
   "name": "청라 아크원 푸르지오",
   "region": "인천",
@@ -7308,7 +7312,9 @@
  },
  "LH:2015122300021055": {
   "first_seen": "2026-11-25",
-  "reminded": [],
+  "reminded": [
+   "lh_end"
+  ],
   "name": "옹진백령 영구임대(마을정비형) 예비입주자 모집 공고",
   "region": "인천광역시",
   "type": "LH 임대",
@@ -7317,7 +7323,9 @@
  },
  "LH:2015122300021054": {
   "first_seen": "2026-11-25",
-  "reminded": [],
+  "reminded": [
+   "lh_end"
+  ],
   "name": "옹진백령 영구임대(공공실버) 예비입주자 모집 공고",
   "region": "인천광역시",
   "type": "LH 임대",
@@ -7489,7 +7497,8 @@
   "first_seen": "2026-12-03",
   "reminded": [
    "tomorrow",
-   "today"
+   "today",
+   "cmpet"
   ],
   "name": "아크메르 동탄 99",
   "region": "경기",
@@ -7505,7 +7514,8 @@
   "first_seen": "2026-12-03",
   "reminded": [
    "tomorrow",
-   "today"
+   "today",
+   "cmpet"
   ],
   "name": "아크메르 동탄 95",
   "region": "경기",
@@ -7520,7 +7530,8 @@
  "REMND:2026910308": {
   "first_seen": "2026-12-03",
   "reminded": [
-   "tomorrow"
+   "tomorrow",
+   "today"
   ],
   "name": "화성 향남 롯데캐슬 시그니처",
   "region": "경기",
@@ -7560,7 +7571,9 @@
  },
  "OFCTL:2026950101": {
   "first_seen": "2026-12-04",
-  "reminded": [],
+  "reminded": [
+   "tomorrow"
+  ],
   "name": "에르노 플레이스 위례",
   "region": "경기",
   "type": "오피스텔/도시형",
@@ -7621,7 +7634,9 @@
  },
  "REMND:2026910310": {
   "first_seen": "2026-12-05",
-  "reminded": [],
+  "reminded": [
+   "tomorrow"
+  ],
   "name": "계양신도시 카이브 유보라(AC3BL)",
   "region": "인천",
   "type": "무순위/잔여세대",
@@ -7634,7 +7649,9 @@
  },
  "REMND:2026910309": {
   "first_seen": "2026-12-05",
-  "reminded": [],
+  "reminded": [
+   "tomorrow"
+  ],
   "name": "계양신도시 카이브 유보라(AC4BL)",
   "region": "인천",
   "type": "무순위/잔여세대",
@@ -7647,7 +7664,9 @@
  },
  "OFCTL:2026950102": {
   "first_seen": "2026-12-05",
-  "reminded": [],
+  "reminded": [
+   "tomorrow"
+  ],
   "name": "왕십리역 어반홈스 A동",
   "region": "서울",
   "type": "오피스텔/도시형",
@@ -7661,7 +7680,8 @@
  "OFCTL:2026950100": {
   "first_seen": "2026-12-05",
   "reminded": [
-   "tomorrow"
+   "tomorrow",
+   "today"
   ],
   "name": "호반써밋 에디션 위례",
   "region": "경기",
