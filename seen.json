@@ -7051,7 +7051,8 @@
   "reminded": [
    "tomorrow",
    "today",
-   "cmpet"
+   "cmpet",
+   "announce"
   ],
   "name": "고양 한신더휴 퍼스트원",
   "region": "경기",
@@ -7531,7 +7532,8 @@
   "first_seen": "2026-12-03",
   "reminded": [
    "tomorrow",
-   "today"
+   "today",
+   "cmpet"
   ],
   "name": "화성 향남 롯데캐슬 시그니처",
   "region": "경기",
@@ -7572,7 +7574,8 @@
  "OFCTL:2026950101": {
   "first_seen": "2026-12-04",
   "reminded": [
-   "tomorrow"
+   "tomorrow",
+   "today"
   ],
   "name": "에르노 플레이스 위례",
   "region": "경기",
@@ -7635,7 +7638,8 @@
  "REMND:2026910310": {
   "first_seen": "2026-12-05",
   "reminded": [
-   "tomorrow"
+   "tomorrow",
+   "today"
   ],
   "name": "계양신도시 카이브 유보라(AC3BL)",
   "region": "인천",
@@ -7650,7 +7654,8 @@
  "REMND:2026910309": {
   "first_seen": "2026-12-05",
   "reminded": [
-   "tomorrow"
+   "tomorrow",
+   "today"
   ],
   "name": "계양신도시 카이브 유보라(AC4BL)",
   "region": "인천",
@@ -7665,7 +7670,8 @@
  "OFCTL:2026950102": {
   "first_seen": "2026-12-05",
   "reminded": [
-   "tomorrow"
+   "tomorrow",
+   "today"
   ],
   "name": "왕십리역 어반홈스 A동",
   "region": "서울",
@@ -7681,7 +7687,8 @@
   "first_seen": "2026-12-05",
   "reminded": [
    "tomorrow",
-   "today"
+   "today",
+   "cmpet"
   ],
   "name": "호반써밋 에디션 위례",
   "region": "경기",
@@ -7701,5 +7708,31 @@
   "type": "LH 임대",
   "rcept_endde": "2026-12-23",
   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021172&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=10&mi=1026"
+ },
+ "REMND:2026910321": {
+  "first_seen": "2026-12-09",
+  "reminded": [],
+  "name": "청라 아크원 푸르지오",
+  "region": "인천",
+  "type": "무순위/잔여세대",
+  "rcept_bgnde": "2026-12-14",
+  "rcept_endde": "2026-12-14",
+  "spsply_bgnde": null,
+  "spsply_endde": null,
+  "przwner_de": "2026-12-17",
+  "url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910321&pblancNo=2026910321"
+ },
+ "REMND:2026910320": {
+  "first_seen": "2026-12-09",
+  "reminded": [],
+  "name": "평택 고덕 우미 린 더 프리미어",
+  "region": "경기",
+  "type": "무순위/잔여세대",
+  "rcept_bgnde": "2026-12-14",
+  "rcept_endde": "2026-12-14",
+  "spsply_bgnde": null,
+  "spsply_endde": null,
+  "przwner_de": "2026-12-17",
+  "url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910320&pblancNo=2026910320"
  }
 }
