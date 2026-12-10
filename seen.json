@@ -7444,7 +7444,8 @@
   "first_seen": "2026-11-28",
   "reminded": [
    "tomorrow",
-   "today"
+   "today",
+   "cmpet"
   ],
   "name": "송도 대광로제비앙 모아엘가",
   "region": "인천",
@@ -7482,7 +7483,8 @@
   "first_seen": "2026-12-03",
   "reminded": [
    "tomorrow",
-   "today"
+   "today",
+   "announce"
   ],
   "name": "e편한세상 시흥장현 퍼스트베뉴",
   "region": "경기",
@@ -7499,7 +7501,8 @@
   "reminded": [
    "tomorrow",
    "today",
-   "cmpet"
+   "cmpet",
+   "announce"
   ],
   "name": "아크메르 동탄 99",
   "region": "경기",
@@ -7516,7 +7519,8 @@
   "reminded": [
    "tomorrow",
    "today",
-   "cmpet"
+   "cmpet",
+   "announce"
   ],
   "name": "아크메르 동탄 95",
   "region": "경기",
@@ -7639,7 +7643,8 @@
   "first_seen": "2026-12-05",
   "reminded": [
    "tomorrow",
-   "today"
+   "today",
+   "cmpet"
   ],
   "name": "계양신도시 카이브 유보라(AC3BL)",
   "region": "인천",
@@ -7655,7 +7660,8 @@
   "first_seen": "2026-12-05",
   "reminded": [
    "tomorrow",
-   "today"
+   "today",
+   "cmpet"
   ],
   "name": "계양신도시 카이브 유보라(AC4BL)",
   "region": "인천",
@@ -7734,5 +7740,18 @@
   "spsply_endde": null,
   "przwner_de": "2026-12-17",
   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910320&pblancNo=2026910320"
+ },
+ "REMND:2026910315": {
+  "first_seen": "2026-12-10",
+  "reminded": [],
+  "name": "중앙하이츠 구성 플랫폼시티",
+  "region": "경기",
+  "type": "무순위/잔여세대",
+  "rcept_bgnde": "2026-12-14",
+  "rcept_endde": "2026-12-14",
+  "spsply_bgnde": null,
+  "spsply_endde": null,
+  "przwner_de": "2026-12-17",
+  "url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910315&pblancNo=2026910315"
  }
 }
