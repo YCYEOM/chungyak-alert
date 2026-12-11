@@ -7159,7 +7159,8 @@
   "reminded": [
    "tomorrow",
    "today",
-   "cmpet"
+   "cmpet",
+   "announce"
   ],
   "name": "청라 아크원 푸르지오",
   "region": "인천",
@@ -7428,7 +7429,8 @@
   "first_seen": "2026-11-28",
   "reminded": [
    "tomorrow",
-   "today"
+   "today",
+   "cmpet"
   ],
   "name": "용인반도체클러스터 동일하이빌 파크밸리 2단지(D1-2블록)",
   "region": "경기",
@@ -7537,7 +7539,8 @@
   "reminded": [
    "tomorrow",
    "today",
-   "cmpet"
+   "cmpet",
+   "announce"
   ],
   "name": "화성 향남 롯데캐슬 시그니처",
   "region": "경기",
@@ -7579,7 +7582,8 @@
   "first_seen": "2026-12-04",
   "reminded": [
    "tomorrow",
-   "today"
+   "today",
+   "cmpet"
   ],
   "name": "에르노 플레이스 위례",
   "region": "경기",
@@ -7694,7 +7698,8 @@
   "reminded": [
    "tomorrow",
    "today",
-   "cmpet"
+   "cmpet",
+   "announce"
   ],
   "name": "호반써밋 에디션 위례",
   "region": "경기",
@@ -7771,5 +7776,18 @@
   "type": "LH 임대",
   "rcept_endde": "2026-12-23",
   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021191&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=10&mi=1026"
+ },
+ "REMND:2026910314": {
+  "first_seen": "2026-12-11",
+  "reminded": [],
+  "name": "천왕역 모아엘가 트레뷰(12차)",
+  "region": "서울",
+  "type": "무순위/잔여세대",
+  "rcept_bgnde": "2026-12-15",
+  "rcept_endde": "2026-12-15",
+  "spsply_bgnde": null,
+  "spsply_endde": null,
+  "przwner_de": "2026-12-18",
+  "url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910314&pblancNo=2026910314"
  }
 }
