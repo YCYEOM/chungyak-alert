@@ -7798,5 +7798,44 @@
   "type": "LH 임대",
   "rcept_endde": "2026-12-16",
   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021201&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=07&mi=1026"
+ },
+ "APT:2026000644": {
+  "first_seen": "2026-12-12",
+  "reminded": [],
+  "name": "시흥거모지구 A-10블록 공공분양주택(본청약)",
+  "region": "경기",
+  "type": "APT 일반분양",
+  "rcept_bgnde": "2026-12-21",
+  "rcept_endde": "2027-01-05",
+  "spsply_bgnde": null,
+  "spsply_endde": null,
+  "przwner_de": "2027-01-15",
+  "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000644&pblancNo=2026000644"
+ },
+ "APT:2026000635": {
+  "first_seen": "2026-12-12",
+  "reminded": [],
+  "name": "시흥 은계 에피트(조합원 취소분)(2회차)",
+  "region": "경기",
+  "type": "APT 일반분양",
+  "rcept_bgnde": "2026-12-21",
+  "rcept_endde": "2026-12-22",
+  "spsply_bgnde": null,
+  "spsply_endde": null,
+  "przwner_de": "2026-12-29",
+  "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000635&pblancNo=2026000635"
+ },
+ "APT:2026000610": {
+  "first_seen": "2026-12-12",
+  "reminded": [],
+  "name": "남한산성입구역 한신더휴 아르크엘",
+  "region": "경기",
+  "type": "APT 일반분양",
+  "rcept_bgnde": "2026-12-21",
+  "rcept_endde": "2026-12-24",
+  "spsply_bgnde": "2026-12-21",
+  "spsply_endde": "2026-12-21",
+  "przwner_de": "2026-12-31",
+  "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000610&pblancNo=2026000610"
  }
 }
