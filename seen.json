@@ -7470,7 +7470,9 @@
  },
  "APT:2026000618": {
   "first_seen": "2026-12-03",
-  "reminded": [],
+  "reminded": [
+   "tomorrow"
+  ],
   "name": "의왕역 한신더휴(조합원 취소분)",
   "region": "경기",
   "type": "APT 일반분양",
@@ -7554,7 +7556,9 @@
  },
  "APT:2026000619": {
   "first_seen": "2026-12-04",
-  "reminded": [],
+  "reminded": [
+   "tomorrow"
+  ],
   "name": "용인 양지 서희스타힐스 하이뷰(조합원취소분)(2회차)",
   "region": "경기",
   "type": "APT 일반분양",
@@ -7567,7 +7571,9 @@
  },
  "APT:2026000547": {
   "first_seen": "2026-12-04",
-  "reminded": [],
+  "reminded": [
+   "tomorrow"
+  ],
   "name": "서초 롯데캐슬 아트팰리스",
   "region": "서울",
   "type": "APT 일반분양",
@@ -7632,7 +7638,9 @@
  },
  "APT:2026000595": {
   "first_seen": "2026-12-05",
-  "reminded": [],
+  "reminded": [
+   "tomorrow"
+  ],
   "name": "용인반도체클러스터 라온프라이빗 파크원",
   "region": "경기",
   "type": "APT 일반분양",
@@ -7722,7 +7730,9 @@
  },
  "REMND:2026910321": {
   "first_seen": "2026-12-09",
-  "reminded": [],
+  "reminded": [
+   "tomorrow"
+  ],
   "name": "청라 아크원 푸르지오",
   "region": "인천",
   "type": "무순위/잔여세대",
@@ -7735,7 +7745,9 @@
  },
  "REMND:2026910320": {
   "first_seen": "2026-12-09",
-  "reminded": [],
+  "reminded": [
+   "tomorrow"
+  ],
   "name": "평택 고덕 우미 린 더 프리미어",
   "region": "경기",
   "type": "무순위/잔여세대",
@@ -7748,7 +7760,9 @@
  },
  "REMND:2026910315": {
   "first_seen": "2026-12-10",
-  "reminded": [],
+  "reminded": [
+   "tomorrow"
+  ],
   "name": "중앙하이츠 구성 플랫폼시티",
   "region": "경기",
   "type": "무순위/잔여세대",
