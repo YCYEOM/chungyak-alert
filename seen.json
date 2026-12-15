@@ -7447,7 +7447,8 @@
   "reminded": [
    "tomorrow",
    "today",
-   "cmpet"
+   "cmpet",
+   "announce"
   ],
   "name": "송도 대광로제비앙 모아엘가",
   "region": "인천",
@@ -7594,7 +7595,8 @@
   "reminded": [
    "tomorrow",
    "today",
-   "cmpet"
+   "cmpet",
+   "announce"
   ],
   "name": "에르노 플레이스 위례",
   "region": "경기",
@@ -7608,7 +7610,9 @@
  },
  "LH:2015122300021161": {
   "first_seen": "2026-12-04",
-  "reminded": [],
+  "reminded": [
+   "lh_end"
+  ],
   "name": "하남풍산3단지 국민임대 예비입주자 모집",
   "region": "경기도",
   "type": "LH 임대",
@@ -7618,7 +7622,8 @@
  "APT:2026000621": {
   "first_seen": "2026-12-05",
   "reminded": [
-   "tomorrow"
+   "tomorrow",
+   "today"
   ],
   "name": "의정부법조타운지구 S1블록 공공분양주택",
   "region": "경기",
@@ -7633,7 +7638,8 @@
  "APT:2026000617": {
   "first_seen": "2026-12-05",
   "reminded": [
-   "tomorrow"
+   "tomorrow",
+   "today"
   ],
   "name": "의정부법조타운지구 S3블록 공공분양주택",
   "region": "경기",
@@ -7744,7 +7750,8 @@
   "first_seen": "2026-12-09",
   "reminded": [
    "tomorrow",
-   "today"
+   "today",
+   "cmpet"
   ],
   "name": "청라 아크원 푸르지오",
   "region": "인천",
@@ -7760,7 +7767,8 @@
   "first_seen": "2026-12-09",
   "reminded": [
    "tomorrow",
-   "today"
+   "today",
+   "cmpet"
   ],
   "name": "평택 고덕 우미 린 더 프리미어",
   "region": "경기",
@@ -7776,7 +7784,8 @@
   "first_seen": "2026-12-10",
   "reminded": [
    "tomorrow",
-   "today"
+   "today",
+   "cmpet"
   ],
   "name": "중앙하이츠 구성 플랫폼시티",
   "region": "경기",
@@ -7809,7 +7818,8 @@
  "REMND:2026910314": {
   "first_seen": "2026-12-11",
   "reminded": [
-   "tomorrow"
+   "tomorrow",
+   "today"
   ],
   "name": "천왕역 모아엘가 트레뷰(12차)",
   "region": "서울",
@@ -7823,7 +7833,9 @@
  },
  "LH:2015122300021201": {
   "first_seen": "2026-12-11",
-  "reminded": [],
+  "reminded": [
+   "lh_end"
+  ],
   "name": "[정정공고]하남풍산3단지 국민임대 예비입주자 모집",
   "region": "경기도",
   "type": "LH 임대",
