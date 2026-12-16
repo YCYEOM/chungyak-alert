@@ -7430,7 +7430,8 @@
   "reminded": [
    "tomorrow",
    "today",
-   "cmpet"
+   "cmpet",
+   "announce"
   ],
   "name": "용인반도체클러스터 동일하이빌 파크밸리 2단지(D1-2블록)",
   "region": "경기",
@@ -7562,7 +7563,8 @@
   "first_seen": "2026-12-04",
   "reminded": [
    "tomorrow",
-   "today"
+   "today",
+   "cmpet"
   ],
   "name": "용인 양지 서희스타힐스 하이뷰(조합원취소분)(2회차)",
   "region": "경기",
@@ -7707,7 +7709,8 @@
   "first_seen": "2026-12-05",
   "reminded": [
    "tomorrow",
-   "today"
+   "today",
+   "cmpet"
   ],
   "name": "왕십리역 어반홈스 A동",
   "region": "서울",
@@ -7819,7 +7822,8 @@
   "first_seen": "2026-12-11",
   "reminded": [
    "tomorrow",
-   "today"
+   "today",
+   "cmpet"
   ],
   "name": "천왕역 모아엘가 트레뷰(12차)",
   "region": "서울",
