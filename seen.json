@@ -7940,5 +7940,79 @@
   "spsply_endde": "2026-12-22",
   "przwner_de": "2027-01-06",
   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000640&pblancNo=2026000640"
+ },
+ "APT:2026000648": {
+  "first_seen": "2026-12-19",
+  "reminded": [],
+  "name": "수원당수지구 B-3블록 공공분양주택",
+  "region": "경기",
+  "type": "APT 일반분양",
+  "rcept_bgnde": "2026-12-28",
+  "rcept_endde": "2026-12-30",
+  "spsply_bgnde": null,
+  "spsply_endde": null,
+  "przwner_de": "2027-01-14",
+  "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000648&pblancNo=2026000648"
+ },
+ "APT:2026000642": {
+  "first_seen": "2026-12-19",
+  "reminded": [],
+  "name": "지웰 엘리움 양주 덕계역(2회차)",
+  "region": "경기",
+  "type": "APT 일반분양",
+  "rcept_bgnde": "2026-12-28",
+  "rcept_endde": "2026-12-30",
+  "spsply_bgnde": "2026-12-28",
+  "spsply_endde": "2026-12-28",
+  "przwner_de": "2027-01-06",
+  "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000642&pblancNo=2026000642"
+ },
+ "APT:2026000628": {
+  "first_seen": "2026-12-19",
+  "reminded": [],
+  "name": "영종에테르자이르네",
+  "region": "인천",
+  "type": "APT 일반분양",
+  "rcept_bgnde": "2026-12-28",
+  "rcept_endde": "2026-12-30",
+  "spsply_bgnde": "2026-12-28",
+  "spsply_endde": "2026-12-28",
+  "przwner_de": "2027-01-07",
+  "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000628&pblancNo=2026000628"
+ },
+ "APT:2026000616": {
+  "first_seen": "2026-12-19",
+  "reminded": [],
+  "name": "검단 서해그랑블 라비에",
+  "region": "인천",
+  "type": "APT 일반분양",
+  "rcept_bgnde": "2026-12-28",
+  "rcept_endde": "2026-12-30",
+  "spsply_bgnde": "2026-12-28",
+  "spsply_endde": "2026-12-28",
+  "przwner_de": "2027-01-07",
+  "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000616&pblancNo=2026000616"
+ },
+ "REMND:2026910323": {
+  "first_seen": "2026-12-19",
+  "reminded": [],
+  "name": "동탄신도시 금강펜테리움 6차 센트럴파크(A59BL)(4차)",
+  "region": "경기",
+  "type": "무순위/잔여세대",
+  "rcept_bgnde": "2026-12-23",
+  "rcept_endde": "2026-12-23",
+  "spsply_bgnde": null,
+  "spsply_endde": null,
+  "przwner_de": "2026-12-29",
+  "url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910323&pblancNo=2026910323"
+ },
+ "LH:2015122300021230": {
+  "first_seen": "2026-12-19",
+  "reminded": [],
+  "name": "[정정공고]의정부송산3단지 공임50년 예비입주자 표준모집공고문 (당첨자발표일 수정)",
+  "region": "경기도",
+  "type": "LH 임대",
+  "rcept_endde": "2026-09-30",
+  "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021230&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=08&mi=1026"
  }
 }
