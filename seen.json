@@ -7856,7 +7856,9 @@
  },
  "APT:2026000644": {
   "first_seen": "2026-12-12",
-  "reminded": [],
+  "reminded": [
+   "tomorrow"
+  ],
   "name": "시흥거모지구 A-10블록 공공분양주택(본청약)",
   "region": "경기",
   "type": "APT 일반분양",
@@ -7869,7 +7871,9 @@
  },
  "APT:2026000635": {
   "first_seen": "2026-12-12",
-  "reminded": [],
+  "reminded": [
+   "tomorrow"
+  ],
   "name": "시흥 은계 에피트(조합원 취소분)(2회차)",
   "region": "경기",
   "type": "APT 일반분양",
@@ -7882,7 +7886,9 @@
  },
  "APT:2026000610": {
   "first_seen": "2026-12-12",
-  "reminded": [],
+  "reminded": [
+   "tomorrow"
+  ],
   "name": "남한산성입구역 한신더휴 아르크엘",
   "region": "경기",
   "type": "APT 일반분양",
