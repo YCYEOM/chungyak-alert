@@ -7565,7 +7565,8 @@
   "reminded": [
    "tomorrow",
    "today",
-   "cmpet"
+   "cmpet",
+   "announce"
   ],
   "name": "용인 양지 서희스타힐스 하이뷰(조합원취소분)(2회차)",
   "region": "경기",
@@ -7857,7 +7858,8 @@
  "APT:2026000644": {
   "first_seen": "2026-12-12",
   "reminded": [
-   "tomorrow"
+   "tomorrow",
+   "today"
   ],
   "name": "시흥거모지구 A-10블록 공공분양주택(본청약)",
   "region": "경기",
@@ -7872,7 +7874,8 @@
  "APT:2026000635": {
   "first_seen": "2026-12-12",
   "reminded": [
-   "tomorrow"
+   "tomorrow",
+   "today"
   ],
   "name": "시흥 은계 에피트(조합원 취소분)(2회차)",
   "region": "경기",
@@ -7887,7 +7890,8 @@
  "APT:2026000610": {
   "first_seen": "2026-12-12",
   "reminded": [
-   "tomorrow"
+   "tomorrow",
+   "today"
   ],
   "name": "남한산성입구역 한신더휴 아르크엘",
   "region": "경기",
@@ -7910,7 +7914,9 @@
  },
  "APT:2026000646": {
   "first_seen": "2026-12-18",
-  "reminded": [],
+  "reminded": [
+   "tomorrow"
+  ],
   "name": "힐스테이트 고덕엘리스트 A35BL",
   "region": "경기",
   "type": "APT 일반분양",
@@ -7923,7 +7929,9 @@
  },
  "APT:2026000645": {
   "first_seen": "2026-12-18",
-  "reminded": [],
+  "reminded": [
+   "tomorrow"
+  ],
   "name": "힐스테이트 고덕엘리스트 A34BL",
   "region": "경기",
   "type": "APT 일반분양",
@@ -7936,7 +7944,9 @@
  },
  "APT:2026000640": {
   "first_seen": "2026-12-18",
-  "reminded": [],
+  "reminded": [
+   "tomorrow"
+  ],
   "name": "힐스테이트 고덕엘리스트 A31BL",
   "region": "경기",
   "type": "APT 일반분양",
