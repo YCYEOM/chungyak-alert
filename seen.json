@@ -8056,5 +8056,18 @@
   "spsply_endde": null,
   "przwner_de": "2027-01-04",
   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910326&pblancNo=2026910326"
+ },
+ "APT:2026000613": {
+  "first_seen": "2026-12-22",
+  "reminded": [],
+  "name": "장안 솔렌시아 아파트",
+  "region": "서울",
+  "type": "APT 일반분양",
+  "rcept_bgnde": "2026-12-31",
+  "rcept_endde": "2027-01-06",
+  "spsply_bgnde": "2026-12-31",
+  "spsply_endde": "2026-12-31",
+  "przwner_de": "2027-01-12",
+  "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000613&pblancNo=2026000613"
  }
 }
