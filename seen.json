@@ -7747,7 +7747,9 @@
  },
  "LH:2015122300021172": {
   "first_seen": "2026-12-07",
-  "reminded": [],
+  "reminded": [
+   "lh_end"
+  ],
   "name": "20261207_부천시 행복주택 예비입주자 모집공고",
   "region": "경기도",
   "type": "LH 임대",
@@ -7810,7 +7812,9 @@
  },
  "LH:2015122300021192": {
   "first_seen": "2026-12-10",
-  "reminded": [],
+  "reminded": [
+   "lh_end"
+  ],
   "name": "[정정공고]2026 하남시 장기전세 예비입주자 모집공고",
   "region": "경기도",
   "type": "LH 임대",
@@ -7819,7 +7823,9 @@
  },
  "LH:2015122300021191": {
   "first_seen": "2026-12-10",
-  "reminded": [],
+  "reminded": [
+   "lh_end"
+  ],
   "name": "[정정공고]20261207_부천시 행복주택 예비입주자 모집공고",
   "region": "경기도",
   "type": "LH 임대",
@@ -7905,7 +7911,9 @@
  },
  "LH:2015122300021224": {
   "first_seen": "2026-12-17",
-  "reminded": [],
+  "reminded": [
+   "lh_end"
+  ],
   "name": "[정정공고]2026 하남시 장기전세 예비입주자 모집공고",
   "region": "경기도",
   "type": "LH 임대",
@@ -7915,7 +7923,8 @@
  "APT:2026000646": {
   "first_seen": "2026-12-18",
   "reminded": [
-   "tomorrow"
+   "tomorrow",
+   "today"
   ],
   "name": "힐스테이트 고덕엘리스트 A35BL",
   "region": "경기",
@@ -7930,7 +7939,8 @@
  "APT:2026000645": {
   "first_seen": "2026-12-18",
   "reminded": [
-   "tomorrow"
+   "tomorrow",
+   "today"
   ],
   "name": "힐스테이트 고덕엘리스트 A34BL",
   "region": "경기",
@@ -7945,7 +7955,8 @@
  "APT:2026000640": {
   "first_seen": "2026-12-18",
   "reminded": [
-   "tomorrow"
+   "tomorrow",
+   "today"
   ],
   "name": "힐스테이트 고덕엘리스트 A31BL",
   "region": "경기",
@@ -8011,7 +8022,9 @@
  },
  "REMND:2026910323": {
   "first_seen": "2026-12-19",
-  "reminded": [],
+  "reminded": [
+   "tomorrow"
+  ],
   "name": "동탄신도시 금강펜테리움 6차 센트럴파크(A59BL)(4차)",
   "region": "경기",
   "type": "무순위/잔여세대",
@@ -8030,5 +8043,18 @@
   "type": "LH 임대",
   "rcept_endde": "2026-09-30",
   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021230&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=08&mi=1026"
+ },
+ "REMND:2026910326": {
+  "first_seen": "2026-12-22",
+  "reminded": [],
+  "name": "아르뮤제자이",
+  "region": "경기",
+  "type": "무순위/잔여세대",
+  "rcept_bgnde": "2026-12-28",
+  "rcept_endde": "2026-12-28",
+  "spsply_bgnde": null,
+  "spsply_endde": null,
+  "przwner_de": "2027-01-04",
+  "url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910326&pblancNo=2026910326"
  }
 }
