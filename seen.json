@@ -7360,7 +7360,8 @@
   "first_seen": "2026-11-27",
   "reminded": [
    "tomorrow",
-   "today"
+   "today",
+   "announce"
   ],
   "name": "병점복합타운 주복1블록 공공분양",
   "region": "경기",
@@ -7477,7 +7478,8 @@
   "reminded": [
    "tomorrow",
    "today",
-   "cmpet"
+   "cmpet",
+   "announce"
   ],
   "name": "의왕역 한신더휴(조합원 취소분)",
   "region": "경기",
@@ -7583,7 +7585,8 @@
   "reminded": [
    "tomorrow",
    "today",
-   "cmpet"
+   "cmpet",
+   "announce"
   ],
   "name": "서초 롯데캐슬 아트팰리스",
   "region": "서울",
@@ -7661,7 +7664,8 @@
   "reminded": [
    "tomorrow",
    "today",
-   "cmpet"
+   "cmpet",
+   "announce"
   ],
   "name": "용인반도체클러스터 라온프라이빗 파크원",
   "region": "경기",
@@ -7881,7 +7885,8 @@
   "first_seen": "2026-12-12",
   "reminded": [
    "tomorrow",
-   "today"
+   "today",
+   "cmpet"
   ],
   "name": "시흥 은계 에피트(조합원 취소분)(2회차)",
   "region": "경기",
@@ -8023,7 +8028,8 @@
  "REMND:2026910323": {
   "first_seen": "2026-12-19",
   "reminded": [
-   "tomorrow"
+   "tomorrow",
+   "today"
   ],
   "name": "동탄신도시 금강펜테리움 6차 센트럴파크(A59BL)(4차)",
   "region": "경기",
