@@ -8115,5 +8115,14 @@
   "spsply_endde": null,
   "przwner_de": "2027-01-04",
   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910327&pblancNo=2026910327"
+ },
+ "LH:2015122300021142": {
+  "first_seen": "2026-12-24",
+  "reminded": [],
+  "name": "서울공릉, 서울양원S1BL 행복주택 예비입주자 모집공고",
+  "region": "서울특별시",
+  "type": "LH 임대",
+  "rcept_endde": "2027-01-06",
+  "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021142&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=10&mi=1026"
  }
 }
