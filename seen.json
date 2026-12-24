@@ -8029,7 +8029,8 @@
   "first_seen": "2026-12-19",
   "reminded": [
    "tomorrow",
-   "today"
+   "today",
+   "cmpet"
   ],
   "name": "동탄신도시 금강펜테리움 6차 센트럴파크(A59BL)(4차)",
   "region": "경기",
@@ -8075,5 +8076,44 @@
   "spsply_endde": "2026-12-31",
   "przwner_de": "2027-01-12",
   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000613&pblancNo=2026000613"
+ },
+ "APT:2026000651": {
+  "first_seen": "2026-12-24",
+  "reminded": [],
+  "name": "영등포자이 디그니티(조합원 취소분)",
+  "region": "서울",
+  "type": "APT 일반분양",
+  "rcept_bgnde": "2027-01-04",
+  "rcept_endde": "2027-01-06",
+  "spsply_bgnde": null,
+  "spsply_endde": null,
+  "przwner_de": "2027-01-12",
+  "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000651&pblancNo=2026000651"
+ },
+ "REMND:2026930052": {
+  "first_seen": "2026-12-24",
+  "reminded": [],
+  "name": "평택지제역자이",
+  "region": "경기",
+  "type": "무순위/잔여세대",
+  "rcept_bgnde": "2026-12-28",
+  "rcept_endde": "2026-12-28",
+  "spsply_bgnde": "2026-12-28",
+  "spsply_endde": "2026-12-28",
+  "przwner_de": "2027-01-04",
+  "url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026930052&pblancNo=2026930052"
+ },
+ "REMND:2026910327": {
+  "first_seen": "2026-12-24",
+  "reminded": [],
+  "name": "해링턴 플레이스 문래",
+  "region": "서울",
+  "type": "무순위/잔여세대",
+  "rcept_bgnde": "2026-12-28",
+  "rcept_endde": "2026-12-28",
+  "spsply_bgnde": null,
+  "spsply_endde": null,
+  "przwner_de": "2027-01-04",
+  "url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910327&pblancNo=2026910327"
  }
 }
