@@ -7902,7 +7902,8 @@
   "first_seen": "2026-12-12",
   "reminded": [
    "tomorrow",
-   "today"
+   "today",
+   "cmpet"
   ],
   "name": "남한산성입구역 한신더휴 아르크엘",
   "region": "경기",
@@ -7929,7 +7930,8 @@
   "first_seen": "2026-12-18",
   "reminded": [
    "tomorrow",
-   "today"
+   "today",
+   "cmpet"
   ],
   "name": "힐스테이트 고덕엘리스트 A35BL",
   "region": "경기",
@@ -7945,7 +7947,8 @@
   "first_seen": "2026-12-18",
   "reminded": [
    "tomorrow",
-   "today"
+   "today",
+   "cmpet"
   ],
   "name": "힐스테이트 고덕엘리스트 A34BL",
   "region": "경기",
@@ -7961,7 +7964,8 @@
   "first_seen": "2026-12-18",
   "reminded": [
    "tomorrow",
-   "today"
+   "today",
+   "cmpet"
   ],
   "name": "힐스테이트 고덕엘리스트 A31BL",
   "region": "경기",
@@ -8124,5 +8128,57 @@
   "type": "LH 임대",
   "rcept_endde": "2027-01-06",
   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021142&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=10&mi=1026"
+ },
+ "APT:2026000652": {
+  "first_seen": "2026-12-25",
+  "reminded": [],
+  "name": "서대문포레스트힐 중앙하이츠",
+  "region": "서울",
+  "type": "APT 일반분양",
+  "rcept_bgnde": "2027-01-04",
+  "rcept_endde": "2027-01-07",
+  "spsply_bgnde": "2027-01-04",
+  "spsply_endde": "2027-01-04",
+  "przwner_de": "2027-01-13",
+  "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000652&pblancNo=2026000652"
+ },
+ "APT:2026000608": {
+  "first_seen": "2026-12-25",
+  "reminded": [],
+  "name": "디에이치 반포124",
+  "region": "서울",
+  "type": "APT 일반분양",
+  "rcept_bgnde": "2027-01-04",
+  "rcept_endde": "2027-01-07",
+  "spsply_bgnde": "2027-01-04",
+  "spsply_endde": "2027-01-04",
+  "przwner_de": "2027-01-13",
+  "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000608&pblancNo=2026000608"
+ },
+ "REMND:2026930054": {
+  "first_seen": "2026-12-25",
+  "reminded": [],
+  "name": "동작 보라매역 프리센트",
+  "region": "서울",
+  "type": "무순위/잔여세대",
+  "rcept_bgnde": "2026-12-29",
+  "rcept_endde": "2026-12-30",
+  "spsply_bgnde": "2026-12-29",
+  "spsply_endde": "2026-12-29",
+  "przwner_de": "2027-01-05",
+  "url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026930054&pblancNo=2026930054"
+ },
+ "OFCTL:2026950104": {
+  "first_seen": "2026-12-25",
+  "reminded": [],
+  "name": "선유 노블레르",
+  "region": "서울",
+  "type": "오피스텔/도시형",
+  "rcept_bgnde": "2026-12-29",
+  "rcept_endde": "2027-01-05",
+  "spsply_bgnde": null,
+  "spsply_endde": null,
+  "przwner_de": "2027-01-08",
+  "url": "https://www.applyhome.co.kr/ai/aia/selectPRMOLttotPblancDetailView.do?houseManageNo=2026950104&pblancNo=2026950104&houseSecd=02"
  }
 }
