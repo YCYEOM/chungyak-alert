@@ -7979,7 +7979,9 @@
  },
  "APT:2026000648": {
   "first_seen": "2026-12-19",
-  "reminded": [],
+  "reminded": [
+   "tomorrow"
+  ],
   "name": "수원당수지구 B-3블록 공공분양주택",
   "region": "경기",
   "type": "APT 일반분양",
@@ -7992,7 +7994,9 @@
  },
  "APT:2026000642": {
   "first_seen": "2026-12-19",
-  "reminded": [],
+  "reminded": [
+   "tomorrow"
+  ],
   "name": "지웰 엘리움 양주 덕계역(2회차)",
   "region": "경기",
   "type": "APT 일반분양",
@@ -8005,7 +8009,9 @@
  },
  "APT:2026000628": {
   "first_seen": "2026-12-19",
-  "reminded": [],
+  "reminded": [
+   "tomorrow"
+  ],
   "name": "영종에테르자이르네",
   "region": "인천",
   "type": "APT 일반분양",
@@ -8018,7 +8024,9 @@
  },
  "APT:2026000616": {
   "first_seen": "2026-12-19",
-  "reminded": [],
+  "reminded": [
+   "tomorrow"
+  ],
   "name": "검단 서해그랑블 라비에",
   "region": "인천",
   "type": "APT 일반분양",
@@ -8057,7 +8065,9 @@
  },
  "REMND:2026910326": {
   "first_seen": "2026-12-22",
-  "reminded": [],
+  "reminded": [
+   "tomorrow"
+  ],
   "name": "아르뮤제자이",
   "region": "경기",
   "type": "무순위/잔여세대",
@@ -8096,7 +8106,9 @@
  },
  "REMND:2026930052": {
   "first_seen": "2026-12-24",
-  "reminded": [],
+  "reminded": [
+   "tomorrow"
+  ],
   "name": "평택지제역자이",
   "region": "경기",
   "type": "무순위/잔여세대",
@@ -8109,7 +8121,9 @@
  },
  "REMND:2026910327": {
   "first_seen": "2026-12-24",
-  "reminded": [],
+  "reminded": [
+   "tomorrow"
+  ],
   "name": "해링턴 플레이스 문래",
   "region": "서울",
   "type": "무순위/잔여세대",
