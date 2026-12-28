@@ -7980,7 +7980,8 @@
  "APT:2026000648": {
   "first_seen": "2026-12-19",
   "reminded": [
-   "tomorrow"
+   "tomorrow",
+   "today"
   ],
   "name": "수원당수지구 B-3블록 공공분양주택",
   "region": "경기",
@@ -7995,7 +7996,8 @@
  "APT:2026000642": {
   "first_seen": "2026-12-19",
   "reminded": [
-   "tomorrow"
+   "tomorrow",
+   "today"
   ],
   "name": "지웰 엘리움 양주 덕계역(2회차)",
   "region": "경기",
@@ -8010,7 +8012,8 @@
  "APT:2026000628": {
   "first_seen": "2026-12-19",
   "reminded": [
-   "tomorrow"
+   "tomorrow",
+   "today"
   ],
   "name": "영종에테르자이르네",
   "region": "인천",
@@ -8025,7 +8028,8 @@
  "APT:2026000616": {
   "first_seen": "2026-12-19",
   "reminded": [
-   "tomorrow"
+   "tomorrow",
+   "today"
   ],
   "name": "검단 서해그랑블 라비에",
   "region": "인천",
@@ -8066,7 +8070,8 @@
  "REMND:2026910326": {
   "first_seen": "2026-12-22",
   "reminded": [
-   "tomorrow"
+   "tomorrow",
+   "today"
   ],
   "name": "아르뮤제자이",
   "region": "경기",
@@ -8107,7 +8112,8 @@
  "REMND:2026930052": {
   "first_seen": "2026-12-24",
   "reminded": [
-   "tomorrow"
+   "tomorrow",
+   "today"
   ],
   "name": "평택지제역자이",
   "region": "경기",
@@ -8122,7 +8128,8 @@
  "REMND:2026910327": {
   "first_seen": "2026-12-24",
   "reminded": [
-   "tomorrow"
+   "tomorrow",
+   "today"
   ],
   "name": "해링턴 플레이스 문래",
   "region": "서울",
@@ -8171,7 +8178,9 @@
  },
  "REMND:2026930054": {
   "first_seen": "2026-12-25",
-  "reminded": [],
+  "reminded": [
+   "tomorrow"
+  ],
   "name": "동작 보라매역 프리센트",
   "region": "서울",
   "type": "무순위/잔여세대",
@@ -8184,7 +8193,9 @@
  },
  "OFCTL:2026950104": {
   "first_seen": "2026-12-25",
-  "reminded": [],
+  "reminded": [
+   "tomorrow"
+  ],
   "name": "선유 노블레르",
   "region": "서울",
   "type": "오피스텔/도시형",
