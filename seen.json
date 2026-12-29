@@ -7886,7 +7886,8 @@
   "reminded": [
    "tomorrow",
    "today",
-   "cmpet"
+   "cmpet",
+   "announce"
   ],
   "name": "시흥 은계 에피트(조합원 취소분)(2회차)",
   "region": "경기",
@@ -8046,7 +8047,8 @@
   "reminded": [
    "tomorrow",
    "today",
-   "cmpet"
+   "cmpet",
+   "announce"
   ],
   "name": "동탄신도시 금강펜테리움 6차 센트럴파크(A59BL)(4차)",
   "region": "경기",
@@ -8071,7 +8073,8 @@
   "first_seen": "2026-12-22",
   "reminded": [
    "tomorrow",
-   "today"
+   "today",
+   "cmpet"
   ],
   "name": "아르뮤제자이",
   "region": "경기",
@@ -8129,7 +8132,8 @@
   "first_seen": "2026-12-24",
   "reminded": [
    "tomorrow",
-   "today"
+   "today",
+   "cmpet"
   ],
   "name": "해링턴 플레이스 문래",
   "region": "서울",
@@ -8179,7 +8183,8 @@
  "REMND:2026930054": {
   "first_seen": "2026-12-25",
   "reminded": [
-   "tomorrow"
+   "tomorrow",
+   "today"
   ],
   "name": "동작 보라매역 프리센트",
   "region": "서울",
@@ -8194,7 +8199,8 @@
  "OFCTL:2026950104": {
   "first_seen": "2026-12-25",
   "reminded": [
-   "tomorrow"
+   "tomorrow",
+   "today"
   ],
   "name": "선유 노블레르",
   "region": "서울",
@@ -8214,5 +8220,31 @@
   "type": "LH 임대",
   "rcept_endde": "2027-01-29",
   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021242&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=09&mi=1026"
+ },
+ "APT:2026000636": {
+  "first_seen": "2026-12-29",
+  "reminded": [],
+  "name": "진위역 서희스타힐스 더 파크뷰(조합원 취소분)",
+  "region": "경기",
+  "type": "APT 일반분양",
+  "rcept_bgnde": "2027-01-07",
+  "rcept_endde": "2027-01-11",
+  "spsply_bgnde": "2027-01-07",
+  "spsply_endde": "2027-01-07",
+  "przwner_de": "2027-01-18",
+  "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000636&pblancNo=2026000636"
+ },
+ "REMND:2026910322": {
+  "first_seen": "2026-12-29",
+  "reminded": [],
+  "name": "청계 노르웨이숲(15차)",
+  "region": "서울",
+  "type": "무순위/잔여세대",
+  "rcept_bgnde": "2027-01-04",
+  "rcept_endde": "2027-01-05",
+  "spsply_bgnde": null,
+  "spsply_endde": null,
+  "przwner_de": "2027-01-08",
+  "url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910322&pblancNo=2026910322"
  }
 }
