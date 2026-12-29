@@ -8246,5 +8246,14 @@
   "spsply_endde": null,
   "przwner_de": "2027-01-08",
   "url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910322&pblancNo=2026910322"
+ },
+ "LH:2015122300021232": {
+  "first_seen": "2026-12-29",
+  "reminded": [],
+  "name": "문산당동1_(공임50년)예비입주자모집",
+  "region": "경기도",
+  "type": "LH 임대",
+  "rcept_endde": "2027-01-14",
+  "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021232&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=08&mi=1026"
  }
 }
