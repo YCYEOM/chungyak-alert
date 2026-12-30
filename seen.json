@@ -8257,5 +8257,14 @@
   "type": "LH 임대",
   "rcept_endde": "2027-01-14",
   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021232&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=08&mi=1026"
+ },
+ "LH:2015122300021249": {
+  "first_seen": "2026-12-30",
+  "reminded": [],
+  "name": "의왕초평 A-4블록 통합공공임대주택 최초 입주자 모집공고",
+  "region": "경기도",
+  "type": "LH 임대",
+  "rcept_endde": "2027-01-13",
+  "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021249&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=48&mi=1026"
  }
 }
