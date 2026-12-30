@@ -8088,7 +8088,9 @@
  },
  "APT:2026000613": {
   "first_seen": "2026-12-22",
-  "reminded": [],
+  "reminded": [
+   "tomorrow"
+  ],
   "name": "장안 솔렌시아 아파트",
   "region": "서울",
   "type": "APT 일반분양",
